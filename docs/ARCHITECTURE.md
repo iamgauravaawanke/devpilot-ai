@@ -29,3 +29,23 @@ See the high-level architecture diagram.
 - Human approval
 - Security
 - Maintainability
+
+
+
+
+
+
+## 5. Module Responsibilities
+
+| Module | Responsibility |
+|---|---|
+| Frontend | Developer interface |
+| Backend API | Request handling and authentication |
+| AI Orchestrator | Controls investigation workflow |
+| Investigation Engine | Incident analysis and evidence correlation |
+| Tool System | Accesses code, logs and databases |
+| Knowledge System | Stores and retrieves historical incidents |
+| Data Layer | Stores application data |
+
+
+
