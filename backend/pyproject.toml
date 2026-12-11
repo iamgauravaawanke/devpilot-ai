@@ -1,0 +1,18 @@
+[project]
+name = "devpilot-ai"
+version = "0.1.0"
+description = "AI Incident Investigation Assistant"
+authors = [
+    {name = "^3.14"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi (>=0.167.0,<0.168.0)",
+    "uvicorn[standard] (>=0.56.0,<0.57.0)",
+    "pydantic-settings (>=2.16.4,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
