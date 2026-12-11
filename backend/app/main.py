@@ -11,5 +11,5 @@ app = FastAPI(
 def root():
     return {
         "message": "Welcome to DevPilot AI",
-        "status": "running",
+        "status": "running"
     }
